@@ -10,6 +10,14 @@ with this file's section as the body, and publishes to Hex. See
 [mob's RELEASE.md](https://github.com/GenericJam/mob/blob/master/RELEASE.md)
 for the canonical process.
 
+## [0.2.2] - 2026-12-31
+
+### Changed
+
+- **Works with mob_dev 0.8.** The optional mob_dev requirement is
+  `~> 0.7.21 or ~> 0.8.0` (was `~> 0.7.21`, which excluded 0.8.0), so an app
+  can upgrade to mob 0.10 and mob_dev 0.8 with mob_scene3d in its deps.
+
 ## [0.2.1] - 2026-10-13
 
 ### Fixed

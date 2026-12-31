@@ -1,7 +1,7 @@
 defmodule MobScene3d.MixProject do
   use Mix.Project
 
-  @version "0.2.1"
+  @version "0.2.2"
   @source_url "https://github.com/GenericJam/mob_scene3d"
 
   def project do
@@ -75,7 +75,8 @@ defmodule MobScene3d.MixProject do
       # the iOS build needs mob_dev >= 0.7.21 (cpp_archive `prebuilt:` and `.m`
       # sources, MOB-427), and an older one would fail late on a missing
       # Filament header. Also `mix mob.plugin.sign` for the release workflow.
-      {:mob_dev, "~> 0.7.21", runtime: false, optional: true},
+      # 0.8 is the Elixir 1.20 line, released with mob 0.10.
+      {:mob_dev, "~> 0.7.21 or ~> 0.8.0", runtime: false, optional: true},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:jump_credo_checks, "~> 0.1.0", only: [:dev, :test], runtime: false},
       # ex_slop — Credo plugin that catches AI-generated Elixir patterns
